@@ -1,0 +1,182 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000620 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-14_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-13_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-13_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-14_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-15_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-06_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-22_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-23_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-20_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-19_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-21_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-24_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-25_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-31_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-02_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-01_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-26_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-05_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-03_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-04_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-06_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-10_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-07_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-09_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-12_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-11_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-13_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-14_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-15_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-18_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-19_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-20_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-05-26_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-05-27_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-05-28_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-05-29_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-01_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-05-31_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-05-30_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-03_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-04_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-05_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-07_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-08_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-09_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-10_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-12_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-11_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-13_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-14_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-16_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-15_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-19_behavior+task.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-01_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-01_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-05-30_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-05-29_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-05-28_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-05-30_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-03_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-05-28_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-03_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-05-29_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-07_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-07_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-19_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-19_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-20_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-19_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-20_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-19_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-22_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-22_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-26_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-26_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-25_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-23_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-25_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-23_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-21_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-31_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-24_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-21_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-31_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-08-24_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-02_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-01_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-01_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-05_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-05_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-04_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-10_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-03_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-04_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-09_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-10_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-03_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-06_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-06_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-12_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-07_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-12_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-19_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-19_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-07_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-11_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-15_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-05-26_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-05-27_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-05-26_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-18_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-20_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-05-31_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-04_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-20_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-18_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-05-31_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-05_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-10_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-12_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-10_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-13_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-06_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-15_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-12_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-14_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-13_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-11_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-09_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-15_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-09_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-16_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-16_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-05-27_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-05_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-14_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Elgar/sub-Elgar_ses-2022-09-02_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-06_spikesorting.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000620/sub-Perle/sub-Perle_ses-2022-06-04_spikesorting.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 142)
+Registered 142 of 142 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000620 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 1
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/000620/000620/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000620/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
