@@ -1,0 +1,175 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-25 14:16:21,995 [    INFO] Validating 142 files
+2026-12-25 14:16:35,875 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:16:35,937 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:16:36,456 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:16:36,657 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:16:36,994 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:16:37,359 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:16:38,135 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:16:38,419 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:16:38,485 [    INFO] [1/142] sub-Perle/sub-Perle_ses-2022-06-04_ecephys.nwb: OK
+2026-12-25 14:16:38,772 [    INFO] [2/142] sub-Perle/sub-Perle_ses-2022-06-10_behavior+task.nwb: OK
+2026-12-25 14:16:39,032 [    INFO] [3/142] sub-Perle/sub-Perle_ses-2022-06-04_behavior+task.nwb: OK
+2026-12-25 14:16:39,226 [    INFO] [4/142] sub-Perle/sub-Perle_ses-2022-05-28_spikesorting.nwb: 1 issue
+2026-12-25 14:16:39,829 [    INFO] [5/142] sub-Perle/sub-Perle_ses-2022-05-27_spikesorting.nwb: 1 issue
+2026-12-25 14:16:40,214 [    INFO] [6/142] sub-Perle/sub-Perle_ses-2022-06-11_spikesorting.nwb: 1 issue
+2026-12-25 14:16:41,288 [    INFO] [7/142] sub-Perle/sub-Perle_ses-2022-06-14_behavior+task.nwb: OK
+2026-12-25 14:16:42,556 [    INFO] [8/142] sub-Perle/sub-Perle_ses-2022-06-19_behavior+task.nwb: OK
+2026-12-25 14:16:44,077 [    INFO] [9/142] sub-Perle/sub-Perle_ses-2022-06-11_ecephys.nwb: OK
+2026-12-25 14:16:44,659 [    INFO] [10/142] sub-Perle/sub-Perle_ses-2022-06-03_behavior+task.nwb: OK
+2026-12-25 14:16:45,852 [    INFO] [11/142] sub-Perle/sub-Perle_ses-2022-06-12_behavior+task.nwb: OK
+2026-12-25 14:16:46,358 [    INFO] [12/142] sub-Perle/sub-Perle_ses-2022-05-28_behavior+task.nwb: OK
+2026-12-25 14:16:46,790 [    INFO] [13/142] sub-Perle/sub-Perle_ses-2022-06-07_behavior+task.nwb: OK
+2026-12-25 14:16:47,978 [    INFO] [14/142] sub-Perle/sub-Perle_ses-2022-05-31_ecephys.nwb: OK
+2026-12-25 14:16:49,937 [    INFO] [15/142] sub-Perle/sub-Perle_ses-2022-06-03_spikesorting.nwb: 1 issue
+2026-12-25 14:16:50,028 [    INFO] [16/142] sub-Perle/sub-Perle_ses-2022-06-11_behavior+task.nwb: OK
+2026-12-25 14:16:51,633 [    INFO] [17/142] sub-Perle/sub-Perle_ses-2022-05-27_behavior+task.nwb: OK
+2026-12-25 14:16:51,750 [    INFO] [18/142] sub-Perle/sub-Perle_ses-2022-06-12_ecephys.nwb: OK
+2026-12-25 14:16:52,551 [    INFO] [19/142] sub-Perle/sub-Perle_ses-2022-06-19_spikesorting.nwb: 2 issues
+2026-12-25 14:16:52,652 [    INFO] [20/142] sub-Perle/sub-Perle_ses-2022-05-27_ecephys.nwb: OK
+2026-12-25 14:16:53,328 [    INFO] [21/142] sub-Perle/sub-Perle_ses-2022-06-09_spikesorting.nwb: 2 issues
+2026-12-25 14:16:53,935 [    INFO] [22/142] sub-Perle/sub-Perle_ses-2022-06-12_spikesorting.nwb: 2 issues
+2026-12-25 14:16:55,262 [    INFO] [23/142] sub-Perle/sub-Perle_ses-2022-06-09_ecephys.nwb: OK
+2026-12-25 14:16:55,844 [    INFO] [24/142] sub-Perle/sub-Perle_ses-2022-06-04_spikesorting.nwb: 2 issues
+2026-12-25 14:16:57,987 [    INFO] [25/142] sub-Perle/sub-Perle_ses-2022-05-26_ecephys.nwb: OK
+2026-12-25 14:16:58,579 [    INFO] [26/142] sub-Perle/sub-Perle_ses-2022-06-01_spikesorting.nwb: 1 issue
+2026-12-25 14:16:58,589 [    INFO] [27/142] sub-Perle/sub-Perle_ses-2022-06-13_ecephys.nwb: OK
+2026-12-25 14:16:59,422 [    INFO] [28/142] sub-Perle/sub-Perle_ses-2022-06-10_spikesorting.nwb: 1 issue
+2026-12-25 14:16:59,587 [    INFO] [29/142] sub-Perle/sub-Perle_ses-2022-06-05_ecephys.nwb: OK
+2026-12-25 14:17:00,996 [    INFO] [30/142] sub-Perle/sub-Perle_ses-2022-06-14_spikesorting.nwb: 1 issue
+2026-12-25 14:17:01,246 [    INFO] [31/142] sub-Perle/sub-Perle_ses-2022-06-06_spikesorting.nwb: 2 issues
+2026-12-25 14:17:03,406 [    INFO] [32/142] sub-Perle/sub-Perle_ses-2022-06-14_ecephys.nwb: OK
+2026-12-25 14:17:03,678 [    INFO] [33/142] sub-Perle/sub-Perle_ses-2022-05-30_behavior+task.nwb: OK
+2026-12-25 14:17:04,460 [    INFO] [34/142] sub-Perle/sub-Perle_ses-2022-06-15_spikesorting.nwb: 1 issue
+2026-12-25 14:17:06,591 [    INFO] [35/142] sub-Perle/sub-Perle_ses-2022-06-10_ecephys.nwb: OK
+2026-12-25 14:17:07,064 [    INFO] [36/142] sub-Perle/sub-Perle_ses-2022-06-01_behavior+task.nwb: OK
+2026-12-25 14:17:07,149 [    INFO] [37/142] sub-Perle/sub-Perle_ses-2022-06-09_behavior+task.nwb: OK
+2026-12-25 14:17:07,425 [    INFO] [38/142] sub-Perle/sub-Perle_ses-2022-06-15_behavior+task.nwb: OK
+2026-12-25 14:17:07,513 [    INFO] [39/142] sub-Perle/sub-Perle_ses-2022-05-28_ecephys.nwb: OK
+2026-12-25 14:17:09,620 [    INFO] [40/142] sub-Perle/sub-Perle_ses-2022-06-06_ecephys.nwb: OK
+2026-12-25 14:17:09,751 [    INFO] [41/142] sub-Perle/sub-Perle_ses-2022-06-13_behavior+task.nwb: OK
+2026-12-25 14:17:11,254 [    INFO] [42/142] sub-Perle/sub-Perle_ses-2022-06-05_behavior+task.nwb: OK
+2026-12-25 14:17:11,663 [    INFO] [43/142] sub-Perle/sub-Perle_ses-2022-06-07_spikesorting.nwb: 1 issue
+2026-12-25 14:17:12,241 [    INFO] [44/142] sub-Perle/sub-Perle_ses-2022-06-13_spikesorting.nwb: 1 issue
+2026-12-25 14:17:13,573 [    INFO] [45/142] sub-Perle/sub-Perle_ses-2022-05-30_spikesorting.nwb: 1 issue
+2026-12-25 14:17:14,394 [    INFO] [46/142] sub-Perle/sub-Perle_ses-2022-06-19_ecephys.nwb: OK
+2026-12-25 14:17:15,365 [    INFO] [47/142] sub-Perle/sub-Perle_ses-2022-05-26_behavior+task.nwb: OK
+2026-12-25 14:17:15,394 [    INFO] [48/142] sub-Perle/sub-Perle_ses-2022-05-29_behavior+task.nwb: OK
+2026-12-25 14:17:16,134 [    INFO] [49/142] sub-Perle/sub-Perle_ses-2022-06-01_ecephys.nwb: OK
+2026-12-25 14:17:16,455 [    INFO] [50/142] sub-Perle/sub-Perle_ses-2022-05-29_ecephys.nwb: OK
+2026-12-25 14:17:17,423 [    INFO] [51/142] sub-Perle/sub-Perle_ses-2022-06-05_spikesorting.nwb: 1 issue
+2026-12-25 14:17:18,502 [    INFO] [52/142] sub-Perle/sub-Perle_ses-2022-06-06_behavior+task.nwb: OK
+2026-12-25 14:17:19,492 [    INFO] [53/142] sub-Perle/sub-Perle_ses-2022-06-07_ecephys.nwb: OK
+2026-12-25 14:17:19,967 [    INFO] [54/142] sub-Perle/sub-Perle_ses-2022-06-16_spikesorting.nwb: 1 issue
+2026-12-25 14:17:20,592 [    INFO] [55/142] sub-Perle/sub-Perle_ses-2022-05-31_behavior+task.nwb: OK
+2026-12-25 14:17:20,906 [    INFO] [56/142] sub-Perle/sub-Perle_ses-2022-05-29_spikesorting.nwb: 2 issues
+2026-12-25 14:17:20,968 [    INFO] [57/142] sub-Perle/sub-Perle_ses-2022-05-30_ecephys.nwb: OK
+2026-12-25 14:17:23,736 [    INFO] [58/142] sub-Perle/sub-Perle_ses-2022-06-16_ecephys.nwb: OK
+2026-12-25 14:17:23,812 [    INFO] [59/142] sub-Perle/sub-Perle_ses-2022-06-15_ecephys.nwb: OK
+2026-12-25 14:17:23,861 [    INFO] [60/142] sub-Perle/sub-Perle_ses-2022-05-26_spikesorting.nwb: 1 issue
+2026-12-25 14:17:24,698 [    INFO] [61/142] sub-Perle/sub-Perle_ses-2022-06-03_ecephys.nwb: OK
+2026-12-25 14:17:25,338 [    INFO] [62/142] sub-Perle/sub-Perle_ses-2022-05-31_spikesorting.nwb: 2 issues
+2026-12-25 14:17:27,564 [    INFO] [63/142] sub-Perle/sub-Perle_ses-2022-06-16_behavior+task.nwb: OK
+2026-12-25 14:17:28,440 [    INFO] [64/142] sub-Perle/sub-Perle_ses-2022-06-08_behavior+task.nwb: OK
+2026-12-25 14:17:28,587 [    INFO] [65/142] sub-Elgar/sub-Elgar_ses-2022-08-31_ecephys.nwb: OK
+2026-12-25 14:17:29,356 [    INFO] [66/142] sub-Elgar/sub-Elgar_ses-2022-09-14_ecephys.nwb: OK
+2026-12-25 14:17:29,711 [    INFO] [67/142] sub-Elgar/sub-Elgar_ses-2022-09-10_behavior+task.nwb: OK
+2026-12-25 14:17:30,311 [    INFO] [68/142] sub-Elgar/sub-Elgar_ses-2022-09-19_spikesorting.nwb: 1 issue
+2026-12-25 14:17:30,426 [    INFO] [69/142] sub-Elgar/sub-Elgar_ses-2022-08-20_spikesorting.nwb: 2 issues
+2026-12-25 14:17:30,441 [    INFO] [70/142] sub-Elgar/sub-Elgar_ses-2022-09-10_ecephys.nwb: OK
+2026-12-25 14:17:33,676 [    INFO] [71/142] sub-Elgar/sub-Elgar_ses-2022-09-18_ecephys.nwb: OK
+2026-12-25 14:17:35,422 [    INFO] [72/142] sub-Elgar/sub-Elgar_ses-2022-09-09_ecephys.nwb: OK
+2026-12-25 14:17:35,807 [    INFO] [73/142] sub-Elgar/sub-Elgar_ses-2022-09-12_behavior+task.nwb: OK
+2026-12-25 14:17:35,951 [    INFO] [74/142] sub-Elgar/sub-Elgar_ses-2022-09-20_spikesorting.nwb: 1 issue
+2026-12-25 14:17:37,243 [    INFO] [75/142] sub-Elgar/sub-Elgar_ses-2022-09-03_behavior+task.nwb: OK
+2026-12-25 14:17:38,037 [    INFO] [76/142] sub-Elgar/sub-Elgar_ses-2022-09-06_behavior+task.nwb: OK
+2026-12-25 14:17:39,573 [    INFO] [77/142] sub-Elgar/sub-Elgar_ses-2022-09-04_behavior+task.nwb: OK
+2026-12-25 14:17:39,716 [    INFO] [78/142] sub-Elgar/sub-Elgar_ses-2022-09-09_behavior+task.nwb: OK
+2026-12-25 14:17:41,215 [    INFO] [79/142] sub-Elgar/sub-Elgar_ses-2022-09-02_behavior+task.nwb: OK
+2026-12-25 14:17:42,425 [    INFO] [80/142] sub-Elgar/sub-Elgar_ses-2022-09-02_spikesorting.nwb: 2 issues
+2026-12-25 14:17:44,870 [    INFO] [81/142] sub-Elgar/sub-Elgar_ses-2022-09-11_behavior+task.nwb: OK
+2026-12-25 14:17:45,144 [    INFO] [82/142] sub-Elgar/sub-Elgar_ses-2022-08-31_spikesorting.nwb: 2 issues
+2026-12-25 14:17:45,665 [    INFO] [83/142] sub-Elgar/sub-Elgar_ses-2022-09-02_ecephys.nwb: OK
+2026-12-25 14:17:45,989 [    INFO] [84/142] sub-Elgar/sub-Elgar_ses-2022-08-25_behavior+task.nwb: OK
+2026-12-25 14:17:46,304 [    INFO] [85/142] sub-Elgar/sub-Elgar_ses-2022-09-04_spikesorting.nwb: 2 issues
+2026-12-25 14:17:47,748 [    INFO] [86/142] sub-Elgar/sub-Elgar_ses-2022-09-07_behavior+task.nwb: OK
+2026-12-25 14:17:48,778 [    INFO] [87/142] sub-Elgar/sub-Elgar_ses-2022-09-13_behavior+task.nwb: OK
+2026-12-25 14:17:49,721 [    INFO] [88/142] sub-Elgar/sub-Elgar_ses-2022-09-05_ecephys.nwb: OK
+2026-12-25 14:17:49,769 [    INFO] [89/142] sub-Elgar/sub-Elgar_ses-2022-08-19_spikesorting.nwb: 2 issues
+2026-12-25 14:17:50,016 [    INFO] [90/142] sub-Elgar/sub-Elgar_ses-2022-09-19_ecephys.nwb: OK
+2026-12-25 14:17:51,871 [    INFO] [91/142] sub-Elgar/sub-Elgar_ses-2022-09-10_spikesorting.nwb: 2 issues
+2026-12-25 14:17:53,774 [    INFO] [92/142] sub-Elgar/sub-Elgar_ses-2022-09-13_ecephys.nwb: OK
+2026-12-25 14:17:53,877 [    INFO] [93/142] sub-Elgar/sub-Elgar_ses-2022-09-15_ecephys.nwb: OK
+2026-12-25 14:17:54,223 [    INFO] [94/142] sub-Elgar/sub-Elgar_ses-2022-08-24_behavior+task.nwb: OK
+2026-12-25 14:17:54,996 [    INFO] [95/142] sub-Elgar/sub-Elgar_ses-2022-09-14_spikesorting.nwb: 2 issues
+2026-12-25 14:17:55,121 [    INFO] [96/142] sub-Elgar/sub-Elgar_ses-2022-09-11_spikesorting.nwb: 2 issues
+2026-12-25 14:17:56,242 [    INFO] [97/142] sub-Elgar/sub-Elgar_ses-2022-09-07_spikesorting.nwb: 1 issue
+2026-12-25 14:17:56,249 [    INFO] [98/142] sub-Elgar/sub-Elgar_ses-2022-09-05_behavior+task.nwb: OK
+2026-12-25 14:17:57,962 [    INFO] [99/142] sub-Elgar/sub-Elgar_ses-2022-09-15_behavior+task.nwb: OK
+2026-12-25 14:18:02,101 [    INFO] [100/142] sub-Elgar/sub-Elgar_ses-2022-09-03_spikesorting.nwb: 2 issues
+2026-12-25 14:18:02,711 [    INFO] [101/142] sub-Elgar/sub-Elgar_ses-2022-08-20_behavior+task.nwb: OK
+2026-12-25 14:18:02,868 [    INFO] [102/142] sub-Elgar/sub-Elgar_ses-2022-08-19_behavior+task.nwb: OK
+2026-12-25 14:18:03,537 [    INFO] [103/142] sub-Elgar/sub-Elgar_ses-2022-08-25_spikesorting.nwb: 1 issue
+2026-12-25 14:18:03,616 [    INFO] [104/142] sub-Elgar/sub-Elgar_ses-2022-08-26_spikesorting.nwb: 2 issues
+2026-12-25 14:18:04,181 [    INFO] [105/142] sub-Elgar/sub-Elgar_ses-2022-09-14_behavior+task.nwb: OK
+2026-12-25 14:18:04,338 [    INFO] [106/142] sub-Elgar/sub-Elgar_ses-2022-09-19_behavior+task.nwb: OK
+2026-12-25 14:18:06,788 [    INFO] [107/142] sub-Elgar/sub-Elgar_ses-2022-09-01_behavior+task.nwb: OK
+2026-12-25 14:18:07,664 [    INFO] [108/142] sub-Elgar/sub-Elgar_ses-2022-08-19_ecephys.nwb: OK
+2026-12-25 14:18:09,002 [    INFO] [109/142] sub-Elgar/sub-Elgar_ses-2022-09-04_ecephys.nwb: OK
+2026-12-25 14:18:09,031 [    INFO] [110/142] sub-Elgar/sub-Elgar_ses-2022-08-22_ecephys.nwb: OK
+2026-12-25 14:18:09,763 [    INFO] [111/142] sub-Elgar/sub-Elgar_ses-2022-09-12_spikesorting.nwb: 1 issue
+2026-12-25 14:18:10,702 [    INFO] [112/142] sub-Elgar/sub-Elgar_ses-2022-09-20_ecephys.nwb: OK
+2026-12-25 14:18:11,660 [    INFO] [113/142] sub-Elgar/sub-Elgar_ses-2022-09-06_spikesorting.nwb: 2 issues
+2026-12-25 14:18:11,827 [    INFO] [114/142] sub-Elgar/sub-Elgar_ses-2022-08-23_spikesorting.nwb: 1 issue
+2026-12-25 14:18:12,095 [    INFO] [115/142] sub-Elgar/sub-Elgar_ses-2022-09-11_ecephys.nwb: OK
+2026-12-25 14:18:13,298 [    INFO] [116/142] sub-Elgar/sub-Elgar_ses-2022-09-01_ecephys.nwb: OK
+2026-12-25 14:18:14,117 [    INFO] [117/142] sub-Elgar/sub-Elgar_ses-2022-09-15_spikesorting.nwb: 1 issue
+2026-12-25 14:18:14,749 [    INFO] [118/142] sub-Elgar/sub-Elgar_ses-2022-09-13_spikesorting.nwb: 2 issues
+2026-12-25 14:18:15,960 [    INFO] [119/142] sub-Elgar/sub-Elgar_ses-2022-08-23_ecephys.nwb: OK
+2026-12-25 14:18:16,244 [    INFO] [120/142] sub-Elgar/sub-Elgar_ses-2022-08-21_ecephys.nwb: OK
+2026-12-25 14:18:17,590 [    INFO] [121/142] sub-Elgar/sub-Elgar_ses-2022-08-26_ecephys.nwb: OK
+2026-12-25 14:18:17,910 [    INFO] [122/142] sub-Elgar/sub-Elgar_ses-2022-09-07_ecephys.nwb: OK
+2026-12-25 14:18:18,468 [    INFO] [123/142] sub-Elgar/sub-Elgar_ses-2022-09-12_ecephys.nwb: OK
+2026-12-25 14:18:19,801 [    INFO] [124/142] sub-Elgar/sub-Elgar_ses-2022-08-21_spikesorting.nwb: 2 issues
+2026-12-25 14:18:19,964 [    INFO] [125/142] sub-Elgar/sub-Elgar_ses-2022-08-24_ecephys.nwb: OK
+2026-12-25 14:18:21,248 [    INFO] [126/142] sub-Elgar/sub-Elgar_ses-2022-08-25_ecephys.nwb: OK
+2026-12-25 14:18:22,112 [    INFO] [127/142] sub-Elgar/sub-Elgar_ses-2022-08-31_behavior+task.nwb: OK
+2026-12-25 14:18:22,680 [    INFO] [128/142] sub-Elgar/sub-Elgar_ses-2022-09-01_spikesorting.nwb: 2 issues
+2026-12-25 14:18:22,805 [    INFO] [129/142] sub-Elgar/sub-Elgar_ses-2022-09-06_ecephys.nwb: OK
+2026-12-25 14:18:24,835 [    INFO] [130/142] sub-Elgar/sub-Elgar_ses-2022-08-24_spikesorting.nwb: 2 issues
+2026-12-25 14:18:25,233 [    INFO] [131/142] sub-Elgar/sub-Elgar_ses-2022-09-18_spikesorting.nwb: 2 issues
+2026-12-25 14:18:26,050 [    INFO] [132/142] sub-Elgar/sub-Elgar_ses-2022-09-09_spikesorting.nwb: 1 issue
+2026-12-25 14:18:28,523 [    INFO] [133/142] sub-Elgar/sub-Elgar_ses-2022-08-26_behavior+task.nwb: OK
+2026-12-25 14:18:28,596 [    INFO] [134/142] sub-Elgar/sub-Elgar_ses-2022-08-22_spikesorting.nwb: 1 issue
+2026-12-25 14:18:29,244 [    INFO] [135/142] sub-Elgar/sub-Elgar_ses-2022-09-03_ecephys.nwb: OK
+2026-12-25 14:18:30,351 [    INFO] [136/142] sub-Elgar/sub-Elgar_ses-2022-09-18_behavior+task.nwb: OK
+2026-12-25 14:18:30,511 [    INFO] [137/142] sub-Elgar/sub-Elgar_ses-2022-08-23_behavior+task.nwb: OK
+2026-12-25 14:18:30,647 [    INFO] [138/142] sub-Elgar/sub-Elgar_ses-2022-09-05_spikesorting.nwb: 1 issue
+2026-12-25 14:18:30,841 [    INFO] [139/142] sub-Elgar/sub-Elgar_ses-2022-09-20_behavior+task.nwb: OK
+2026-12-25 14:18:32,409 [    INFO] [140/142] sub-Elgar/sub-Elgar_ses-2022-08-20_ecephys.nwb: OK
+2026-12-25 14:18:35,458 [    INFO] [141/142] sub-Elgar/sub-Elgar_ses-2022-08-22_behavior+task.nwb: OK
+2026-12-25 14:18:36,424 [    INFO] [142/142] sub-Elgar/sub-Elgar_ses-2022-08-21_behavior+task.nwb: OK
+2026-12-25 14:18:37,902 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 212
+By severity:
+  ERROR: 23
+  WARNING: 47
+  INFO: 142
+By validator:
+  dandi: 142
+  nwbinspector: 70
+By standard:
+  DANDI-LAYOUT: 142
+  N/A: 70
+2026-12-25 14:18:37,903 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.16.19Z-4059.log
+2026-12-25 14:18:38,768 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.18.38Z-35976.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
